@@ -1,4 +1,4 @@
-<h1 align="center">Samah Elmenady</h1>
+ <h1 align="center">Samah Elmenady</h1>
 
 <p align="center">
   <strong>Generative AI Engineer</strong><br/>
@@ -95,14 +95,6 @@ My work focuses on building end-to-end AI systems, from data preparation and mod
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ---
-
-## Experience
-
-| Role | Organization | Period |
-|---|---|---|
-| Generative AI Engineering Trainee | Baianat | Jul 2026 – Aug 2026 |
-| AI & Machine Learning Trainee | CREATIVA Innovation Hub | Aug 2025 – Oct 2025 |
-| Machine Learning Intern | Genius Technology Center (GTC) | Aug 2025 – Sep 2025 |
 
 ## Education
 
