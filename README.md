@@ -1,4 +1,4 @@
- <h1 align="center">Samah Elmenady</h1>
+<h1 align="center">Samah Elmenady</h1>
 
 <p align="center">
   <strong>Generative AI Engineer</strong><br/>
@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samah-elmenady-9937182a2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://samahportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://samahelmenady.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.kaggle.com/samahelmenady"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="mailto:samahelmenady@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -130,6 +130,6 @@ I am open to AI engineering opportunities, technical collaborations, and project
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samah-elmenady-9937182a2/">LinkedIn</a> •
-  <a href="https://samahportfolio.vercel.app">Portfolio</a> •
+  <a href="https://samahelmenady.vercel.app/">Portfolio</a> •
   <a href="mailto:samahelmenady@gmail.com">Email</a>
 </p>
